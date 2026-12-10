@@ -1,0 +1,21 @@
+{
+  "as_of": "2026-12-10",
+  "flags": {
+    "FarmFresh Routes": [],
+    "Kavach Health": [
+      "low_runway"
+    ],
+    "LedgerLeaf": [
+      "revenue_flat"
+    ],
+    "SolarSaathi": [
+      "revenue_drop"
+    ],
+    "Shiksha Loop": [
+      "silent"
+    ],
+    "BuildBuddy": [
+      "burn_outpacing"
+    ]
+  }
+}

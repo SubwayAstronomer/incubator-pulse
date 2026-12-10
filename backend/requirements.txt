@@ -1,0 +1,17 @@
+fastapi==0.166.0
+uvicorn==0.54.0
+python-multipart==0.0.32
+SQLAlchemy==2.1.10
+psycopg[binary]==3.3.10
+pydantic-ai-slim[google]==2.80.0
+celery==5.7.0
+redis==8.2.0
+httpx==0.29.0
+rapidfuzz==3.14.7
+PyYAML==6.0.3
+pytest==9.1.1
+python-dateutil==2.9.0.post0
+reportlab==5.0.1
+pymupdf==2.2
+google-api-python-client==2.204.0
+google-auth==2.63.4

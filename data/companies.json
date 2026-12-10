@@ -1,0 +1,32 @@
+[
+  {
+    "name": "FarmFresh Routes",
+    "sector": "agritech",
+    "founder_email": "kavya@farmfresh.example"
+  },
+  {
+    "name": "Kavach Health",
+    "sector": "healthtech",
+    "founder_email": "arun@kavach.example"
+  },
+  {
+    "name": "LedgerLeaf",
+    "sector": "fintech",
+    "founder_email": "neha@ledgerleaf.example"
+  },
+  {
+    "name": "SolarSaathi",
+    "sector": "climate",
+    "founder_email": "imran@solarsaathi.example"
+  },
+  {
+    "name": "Shiksha Loop",
+    "sector": "edtech",
+    "founder_email": "ritu@shikshaloop.example"
+  },
+  {
+    "name": "BuildBuddy",
+    "sector": "saas",
+    "founder_email": "sameer@buildbuddy.example"
+  }
+]

@@ -1,0 +1,934 @@
+{
+  "farmfresh-routes-2026-06": {
+    "company_name": "FarmFresh Routes",
+    "month": "2026-06",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 310000.0,
+        "quote": "Revenue for the month was Rs 3.1 lakh"
+      },
+      {
+        "name": "burn_inr",
+        "value": 600000.0,
+        "quote": "net burn of Rs 6.0 lakh"
+      },
+      {
+        "name": "cash_inr",
+        "value": 9500000.0,
+        "quote": "Rs 95.0 lakh in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 9,
+        "quote": "Team size is now 9"
+      }
+    ],
+    "asks": []
+  },
+  "farmfresh-routes-2026-07": {
+    "company_name": "FarmFresh Routes",
+    "month": "2026-07",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 360000.0,
+        "quote": "Revenue for the month was Rs 3.6 lakh"
+      },
+      {
+        "name": "burn_inr",
+        "value": 620000.0,
+        "quote": "net burn of Rs 6.2 lakh"
+      },
+      {
+        "name": "cash_inr",
+        "value": 8900000.0,
+        "quote": "Rs 89.0 lakh in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 9,
+        "quote": "Team size is now 9"
+      }
+    ],
+    "asks": []
+  },
+  "farmfresh-routes-2026-08": {
+    "company_name": "FarmFresh Routes",
+    "month": "2026-08",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 420000.0,
+        "quote": "Revenue for the month was Rs 4.2 lakh"
+      },
+      {
+        "name": "burn_inr",
+        "value": 630000.0,
+        "quote": "net burn of Rs 6.3 lakh"
+      },
+      {
+        "name": "cash_inr",
+        "value": 8300000.0,
+        "quote": "Rs 83.0 lakh in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 10,
+        "quote": "Team size is now 10"
+      }
+    ],
+    "asks": []
+  },
+  "farmfresh-routes-2026-09": {
+    "company_name": "FarmFresh Routes",
+    "month": "2026-09",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 490000.0,
+        "quote": "Revenue for the month was Rs 4.9 lakh"
+      },
+      {
+        "name": "burn_inr",
+        "value": 650000.0,
+        "quote": "net burn of Rs 6.5 lakh"
+      },
+      {
+        "name": "cash_inr",
+        "value": 7700000.0,
+        "quote": "Rs 77.0 lakh in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 11,
+        "quote": "Team size is now 11"
+      }
+    ],
+    "asks": []
+  },
+  "farmfresh-routes-2026-10": {
+    "company_name": "FarmFresh Routes",
+    "month": "2026-10",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 560000.0,
+        "quote": "Revenue for the month was Rs 5.6 lakh"
+      },
+      {
+        "name": "burn_inr",
+        "value": 660000.0,
+        "quote": "net burn of Rs 6.6 lakh"
+      },
+      {
+        "name": "cash_inr",
+        "value": 7100000.0,
+        "quote": "Rs 71.0 lakh in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 11,
+        "quote": "Team size is now 11"
+      }
+    ],
+    "asks": []
+  },
+  "farmfresh-routes-2026-11": {
+    "company_name": "FarmFresh Routes",
+    "month": "2026-11",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 640000.0,
+        "quote": "Revenue for the month was Rs 6.4 lakh"
+      },
+      {
+        "name": "burn_inr",
+        "value": 680000.0,
+        "quote": "net burn of Rs 6.8 lakh"
+      },
+      {
+        "name": "cash_inr",
+        "value": 6500000.0,
+        "quote": "Rs 65.0 lakh in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 12,
+        "quote": "Team size is now 12"
+      }
+    ],
+    "asks": [
+      {
+        "category": "sales_intros",
+        "text": "Intros to procurement heads at two Chennai hotel chains",
+        "quote": "intros to procurement heads at hotel chains in Chennai"
+      }
+    ]
+  },
+  "kavach-health-2026-06": {
+    "company_name": "Kavach Health",
+    "month": "2026-06",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 120000.0,
+        "quote": "Revenue for the month was Rs 1,20,000"
+      },
+      {
+        "name": "burn_inr",
+        "value": 900000.0,
+        "quote": "net burn of Rs 9,00,000"
+      },
+      {
+        "name": "cash_inr",
+        "value": 7000000.0,
+        "quote": "Rs 70,00,000 in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 14,
+        "quote": "Team size is now 14"
+      }
+    ],
+    "asks": []
+  },
+  "kavach-health-2026-07": {
+    "company_name": "Kavach Health",
+    "month": "2026-07",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 130000.0,
+        "quote": "Revenue for the month was Rs 1,30,000"
+      },
+      {
+        "name": "burn_inr",
+        "value": 950000.0,
+        "quote": "net burn of Rs 9,50,000"
+      },
+      {
+        "name": "cash_inr",
+        "value": 6100000.0,
+        "quote": "Rs 61,00,000 in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 14,
+        "quote": "Team size is now 14"
+      }
+    ],
+    "asks": []
+  },
+  "kavach-health-2026-08": {
+    "company_name": "Kavach Health",
+    "month": "2026-08",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 130000.0,
+        "quote": "Revenue for the month was Rs 1,30,000"
+      },
+      {
+        "name": "burn_inr",
+        "value": 1000000.0,
+        "quote": "net burn of Rs 10,00,000"
+      },
+      {
+        "name": "cash_inr",
+        "value": 5100000.0,
+        "quote": "Rs 51,00,000 in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 15,
+        "quote": "Team size is now 15"
+      }
+    ],
+    "asks": []
+  },
+  "kavach-health-2026-09": {
+    "company_name": "Kavach Health",
+    "month": "2026-09",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 150000.0,
+        "quote": "Revenue for the month was Rs 1,50,000"
+      },
+      {
+        "name": "burn_inr",
+        "value": 1050000.0,
+        "quote": "net burn of Rs 10,50,000"
+      },
+      {
+        "name": "cash_inr",
+        "value": 4100000.0,
+        "quote": "Rs 41,00,000 in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 15,
+        "quote": "Team size is now 15"
+      }
+    ],
+    "asks": []
+  },
+  "kavach-health-2026-10": {
+    "company_name": "Kavach Health",
+    "month": "2026-10",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 160000.0,
+        "quote": "Revenue for the month was Rs 1,60,000"
+      },
+      {
+        "name": "burn_inr",
+        "value": 1100000.0,
+        "quote": "net burn of Rs 11,00,000"
+      },
+      {
+        "name": "cash_inr",
+        "value": 3000000.0,
+        "quote": "Rs 30,00,000 in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 15,
+        "quote": "Team size is now 15"
+      }
+    ],
+    "asks": [
+      {
+        "category": "regulatory",
+        "text": "Help with CDSCO class B registration for the monitor",
+        "quote": "help with our CDSCO class B registration"
+      }
+    ]
+  },
+  "kavach-health-2026-11": {
+    "company_name": "Kavach Health",
+    "month": "2026-11",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 170000.0,
+        "quote": "Revenue for the month was Rs 1,70,000"
+      },
+      {
+        "name": "burn_inr",
+        "value": 1150000.0,
+        "quote": "net burn of Rs 11,50,000"
+      },
+      {
+        "name": "cash_inr",
+        "value": 1900000.0,
+        "quote": "Rs 19,00,000 in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 15,
+        "quote": "Team size is now 15"
+      }
+    ],
+    "asks": [
+      {
+        "category": "fundraising",
+        "text": "Bridge round of Rs 1 crore from angels",
+        "quote": "raising a bridge of Rs 1 crore from angels"
+      }
+    ]
+  },
+  "ledgerleaf-2026-06": {
+    "company_name": "LedgerLeaf",
+    "month": "2026-06",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 800000.0,
+        "quote": "Revenue for the month was Rs 8.0 lakh"
+      },
+      {
+        "name": "burn_inr",
+        "value": 700000.0,
+        "quote": "net burn of Rs 7.0 lakh"
+      },
+      {
+        "name": "cash_inr",
+        "value": 15000000.0,
+        "quote": "Rs 150.0 lakh in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 12,
+        "quote": "Team size is now 12"
+      }
+    ],
+    "asks": []
+  },
+  "ledgerleaf-2026-07": {
+    "company_name": "LedgerLeaf",
+    "month": "2026-07",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 860000.0,
+        "quote": "Revenue for the month was Rs 8.6 lakh"
+      },
+      {
+        "name": "burn_inr",
+        "value": 710000.0,
+        "quote": "net burn of Rs 7.1 lakh"
+      },
+      {
+        "name": "cash_inr",
+        "value": 14300000.0,
+        "quote": "Rs 143.0 lakh in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 12,
+        "quote": "Team size is now 12"
+      }
+    ],
+    "asks": []
+  },
+  "ledgerleaf-2026-08": {
+    "company_name": "LedgerLeaf",
+    "month": "2026-08",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 870000.0,
+        "quote": "Revenue for the month was Rs 8.7 lakh"
+      },
+      {
+        "name": "burn_inr",
+        "value": 710000.0,
+        "quote": "net burn of Rs 7.1 lakh"
+      },
+      {
+        "name": "cash_inr",
+        "value": 13600000.0,
+        "quote": "Rs 136.0 lakh in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 12,
+        "quote": "Team size is now 12"
+      }
+    ],
+    "asks": []
+  },
+  "ledgerleaf-2026-09": {
+    "company_name": "LedgerLeaf",
+    "month": "2026-09",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 875000.0,
+        "quote": "Revenue for the month was Rs 8.8 lakh"
+      },
+      {
+        "name": "burn_inr",
+        "value": 720000.0,
+        "quote": "net burn of Rs 7.2 lakh"
+      },
+      {
+        "name": "cash_inr",
+        "value": 12900000.0,
+        "quote": "Rs 129.0 lakh in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 13,
+        "quote": "Team size is now 13"
+      }
+    ],
+    "asks": []
+  },
+  "ledgerleaf-2026-10": {
+    "company_name": "LedgerLeaf",
+    "month": "2026-10",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 880000.0,
+        "quote": "Revenue for the month was Rs 8.8 lakh"
+      },
+      {
+        "name": "burn_inr",
+        "value": 720000.0,
+        "quote": "net burn of Rs 7.2 lakh"
+      },
+      {
+        "name": "cash_inr",
+        "value": 12200000.0,
+        "quote": "Rs 122.0 lakh in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 13,
+        "quote": "Team size is now 13"
+      }
+    ],
+    "asks": []
+  },
+  "ledgerleaf-2026-11": {
+    "company_name": "LedgerLeaf",
+    "month": "2026-11",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 885000.0,
+        "quote": "Revenue for the month was Rs 8.8 lakh"
+      },
+      {
+        "name": "burn_inr",
+        "value": 730000.0,
+        "quote": "net burn of Rs 7.3 lakh"
+      },
+      {
+        "name": "cash_inr",
+        "value": 11500000.0,
+        "quote": "Rs 115.0 lakh in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 13,
+        "quote": "Team size is now 13"
+      }
+    ],
+    "asks": [
+      {
+        "category": "hiring",
+        "text": "Hire a senior backend engineer who has built payment reconciliation",
+        "quote": "a senior backend engineer who has built payment reconciliation"
+      }
+    ]
+  },
+  "solarsaathi-2026-06": {
+    "company_name": "SolarSaathi",
+    "month": "2026-06",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 500000.0,
+        "quote": "Revenue for the month was Rs 5,00,000"
+      },
+      {
+        "name": "burn_inr",
+        "value": 500000.0,
+        "quote": "net burn of Rs 5,00,000"
+      },
+      {
+        "name": "cash_inr",
+        "value": 12000000.0,
+        "quote": "Rs 1,20,00,000 in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 10,
+        "quote": "Team size is now 10"
+      }
+    ],
+    "asks": []
+  },
+  "solarsaathi-2026-07": {
+    "company_name": "SolarSaathi",
+    "month": "2026-07",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 550000.0,
+        "quote": "Revenue for the month was Rs 5,50,000"
+      },
+      {
+        "name": "burn_inr",
+        "value": 520000.0,
+        "quote": "net burn of Rs 5,20,000"
+      },
+      {
+        "name": "cash_inr",
+        "value": 11500000.0,
+        "quote": "Rs 1,15,00,000 in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 10,
+        "quote": "Team size is now 10"
+      }
+    ],
+    "asks": []
+  },
+  "solarsaathi-2026-08": {
+    "company_name": "SolarSaathi",
+    "month": "2026-08",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 610000.0,
+        "quote": "Revenue for the month was Rs 6,10,000"
+      },
+      {
+        "name": "burn_inr",
+        "value": 530000.0,
+        "quote": "net burn of Rs 5,30,000"
+      },
+      {
+        "name": "cash_inr",
+        "value": 11000000.0,
+        "quote": "Rs 1,10,00,000 in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 11,
+        "quote": "Team size is now 11"
+      }
+    ],
+    "asks": []
+  },
+  "solarsaathi-2026-09": {
+    "company_name": "SolarSaathi",
+    "month": "2026-09",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 680000.0,
+        "quote": "Revenue for the month was Rs 6,80,000"
+      },
+      {
+        "name": "burn_inr",
+        "value": 550000.0,
+        "quote": "net burn of Rs 5,50,000"
+      },
+      {
+        "name": "cash_inr",
+        "value": 10500000.0,
+        "quote": "Rs 1,05,00,000 in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 11,
+        "quote": "Team size is now 11"
+      }
+    ],
+    "asks": []
+  },
+  "solarsaathi-2026-10": {
+    "company_name": "SolarSaathi",
+    "month": "2026-10",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 720000.0,
+        "quote": "Revenue for the month was Rs 7,20,000"
+      },
+      {
+        "name": "burn_inr",
+        "value": 560000.0,
+        "quote": "net burn of Rs 5,60,000"
+      },
+      {
+        "name": "cash_inr",
+        "value": 10000000.0,
+        "quote": "Rs 1,00,00,000 in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 12,
+        "quote": "Team size is now 12"
+      }
+    ],
+    "asks": []
+  },
+  "solarsaathi-2026-11": {
+    "company_name": "SolarSaathi",
+    "month": "2026-11",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 520000.0,
+        "quote": "Revenue for the month was Rs 5,20,000"
+      },
+      {
+        "name": "burn_inr",
+        "value": 580000.0,
+        "quote": "net burn of Rs 5,80,000"
+      },
+      {
+        "name": "cash_inr",
+        "value": 9400000.0,
+        "quote": "Rs 94,00,000 in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 12,
+        "quote": "Team size is now 12"
+      }
+    ],
+    "asks": [
+      {
+        "category": "go_to_market",
+        "text": "Advice on selling rooftop solar to manufacturing plants after losing two residential channel partners",
+        "quote": "selling to manufacturing plants"
+      }
+    ]
+  },
+  "shiksha-loop-2026-06": {
+    "company_name": "Shiksha Loop",
+    "month": "2026-06",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 200000.0,
+        "quote": "Revenue for the month was Rs 2.0 lakh"
+      },
+      {
+        "name": "burn_inr",
+        "value": 400000.0,
+        "quote": "net burn of Rs 4.0 lakh"
+      },
+      {
+        "name": "cash_inr",
+        "value": 6000000.0,
+        "quote": "Rs 60.0 lakh in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 7,
+        "quote": "Team size is now 7"
+      }
+    ],
+    "asks": []
+  },
+  "shiksha-loop-2026-07": {
+    "company_name": "Shiksha Loop",
+    "month": "2026-07",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 220000.0,
+        "quote": "Revenue for the month was Rs 2.2 lakh"
+      },
+      {
+        "name": "burn_inr",
+        "value": 410000.0,
+        "quote": "net burn of Rs 4.1 lakh"
+      },
+      {
+        "name": "cash_inr",
+        "value": 5600000.0,
+        "quote": "Rs 56.0 lakh in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 7,
+        "quote": "Team size is now 7"
+      }
+    ],
+    "asks": []
+  },
+  "shiksha-loop-2026-08": {
+    "company_name": "Shiksha Loop",
+    "month": "2026-08",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 230000.0,
+        "quote": "Revenue for the month was Rs 2.3 lakh"
+      },
+      {
+        "name": "burn_inr",
+        "value": 420000.0,
+        "quote": "net burn of Rs 4.2 lakh"
+      },
+      {
+        "name": "cash_inr",
+        "value": 5200000.0,
+        "quote": "Rs 52.0 lakh in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 7,
+        "quote": "Team size is now 7"
+      }
+    ],
+    "asks": []
+  },
+  "buildbuddy-2026-06": {
+    "company_name": "BuildBuddy",
+    "month": "2026-06",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 600000.0,
+        "quote": "Revenue for the month was Rs 6,00,000"
+      },
+      {
+        "name": "burn_inr",
+        "value": 800000.0,
+        "quote": "net burn of Rs 8,00,000"
+      },
+      {
+        "name": "cash_inr",
+        "value": 30000000.0,
+        "quote": "Rs 3,00,00,000 in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 15,
+        "quote": "Team size is now 15"
+      }
+    ],
+    "asks": []
+  },
+  "buildbuddy-2026-07": {
+    "company_name": "BuildBuddy",
+    "month": "2026-07",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 630000.0,
+        "quote": "Revenue grew 5.0% over last month",
+        "derived_from_previous_month": true
+      },
+      {
+        "name": "burn_inr",
+        "value": 900000.0,
+        "quote": "net burn of Rs 9,00,000"
+      },
+      {
+        "name": "cash_inr",
+        "value": 29100000.0,
+        "quote": "Rs 2,91,00,000 in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 17,
+        "quote": "Team size is now 17"
+      }
+    ],
+    "asks": []
+  },
+  "buildbuddy-2026-08": {
+    "company_name": "BuildBuddy",
+    "month": "2026-08",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 650000.0,
+        "quote": "Revenue grew 3.2% over last month",
+        "derived_from_previous_month": true
+      },
+      {
+        "name": "burn_inr",
+        "value": 1020000.0,
+        "quote": "net burn of Rs 10,20,000"
+      },
+      {
+        "name": "cash_inr",
+        "value": 28100000.0,
+        "quote": "Rs 2,81,00,000 in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 19,
+        "quote": "Team size is now 19"
+      }
+    ],
+    "asks": []
+  },
+  "buildbuddy-2026-09": {
+    "company_name": "BuildBuddy",
+    "month": "2026-09",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 670000.0,
+        "quote": "Revenue grew 3.1% over last month",
+        "derived_from_previous_month": true
+      },
+      {
+        "name": "burn_inr",
+        "value": 1160000.0,
+        "quote": "net burn of Rs 11,60,000"
+      },
+      {
+        "name": "cash_inr",
+        "value": 26900000.0,
+        "quote": "Rs 2,69,00,000 in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 22,
+        "quote": "Team size is now 22"
+      }
+    ],
+    "asks": []
+  },
+  "buildbuddy-2026-10": {
+    "company_name": "BuildBuddy",
+    "month": "2026-10",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 690000.0,
+        "quote": "Revenue grew 3.0% over last month",
+        "derived_from_previous_month": true
+      },
+      {
+        "name": "burn_inr",
+        "value": 1320000.0,
+        "quote": "net burn of Rs 13,20,000"
+      },
+      {
+        "name": "cash_inr",
+        "value": 25600000.0,
+        "quote": "Rs 2,56,00,000 in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 25,
+        "quote": "Team size is now 25"
+      }
+    ],
+    "asks": []
+  },
+  "buildbuddy-2026-11": {
+    "company_name": "BuildBuddy",
+    "month": "2026-11",
+    "metrics": [
+      {
+        "name": "revenue_inr",
+        "value": 710000.0,
+        "quote": "Revenue grew 2.9% over last month",
+        "derived_from_previous_month": true
+      },
+      {
+        "name": "burn_inr",
+        "value": 1500000.0,
+        "quote": "net burn of Rs 15,00,000"
+      },
+      {
+        "name": "cash_inr",
+        "value": 24100000.0,
+        "quote": "Rs 2,41,00,000 in the bank"
+      },
+      {
+        "name": "headcount",
+        "value": 28,
+        "quote": "Team size is now 28"
+      }
+    ],
+    "asks": [
+      {
+        "category": "finance",
+        "text": "Review of the hiring plan against burn",
+        "quote": "review our hiring plan against burn"
+      }
+    ]
+  }
+}

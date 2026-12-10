@@ -1,0 +1,45 @@
+# Fictional mentor network for the demo. Replace with your incubator's list.
+# expertise uses the same categories founders' asks are classified into.
+mentors:
+  - id: m1
+    name: Rekha Narayanan
+    email: rekha@mentors.example
+    expertise: [fundraising, finance]
+    sectors: [fintech, saas]
+    note: Former CFO of a Series B SaaS company; has run two seed rounds.
+    capacity_per_month: 2
+  - id: m2
+    name: Anil Varghese
+    email: anil@mentors.example
+    expertise: [sales_intros, go_to_market]
+    sectors: [agritech, consumer]
+    note: Built rural distribution for an agri-input brand across Tamil Nadu and Karnataka.
+    capacity_per_month: 3
+  - id: m3
+    name: Dr. Sunita Rao
+    email: sunita@mentors.example
+    expertise: [regulatory, product]
+    sectors: [healthtech]
+    note: Medical device regulatory consultant; CDSCO registrations and hospital pilots.
+    capacity_per_month: 2
+  - id: m4
+    name: Farhan Qureshi
+    email: farhan@mentors.example
+    expertise: [hiring, product]
+    sectors: [saas, deeptech, fintech]
+    note: Engineering leader; has hired first engineering teams at three startups.
+    capacity_per_month: 4
+  - id: m5
+    name: Lakshmi Iyer
+    email: lakshmi@mentors.example
+    expertise: [go_to_market, sales_intros]
+    sectors: [saas, climate]
+    note: Enterprise sales for manufacturing customers; knows plant procurement teams.
+    capacity_per_month: 2
+  - id: m6
+    name: Vivek Menon
+    email: vivek@mentors.example
+    expertise: [fundraising]
+    sectors: [climate, deeptech, agritech]
+    note: Angel investor in hardware and climate; runs a small syndicate.
+    capacity_per_month: 3

@@ -1,0 +1,8 @@
+# When a startup needs the incubator's attention. Thresholds are deliberate starting points;
+# tune them with the programme team and keep this file under version control.
+runway_months_below: 6          # cash / average burn of the last 3 reported months
+revenue_drop_pct: 20            # month-on-month revenue fall that counts as a drop
+revenue_flat_months: 3          # months of growth under flat_growth_pct in a row
+flat_growth_pct: 2
+burn_outpacing_months: 3        # months in a row where burn grew faster than revenue
+silent_days: 45                 # no update for this long

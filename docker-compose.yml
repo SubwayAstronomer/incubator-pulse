@@ -1,0 +1,42 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment: { POSTGRES_USER: pulse, POSTGRES_PASSWORD: pulse, POSTGRES_DB: pulse }
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U pulse"], interval: 3s, retries: 20 }
+
+  redis:
+    image: redis:7-alpine
+
+  api:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://pulse:pulse@db:5432/pulse
+      REDIS_URL: redis://redis:6379/0
+      GOOGLE_TOKEN_PATH: /srv/secrets/token.json
+      UPDATES_SOURCE: ${UPDATES_SOURCE:-directory}
+    volumes: ["./secrets:/srv/secrets:ro"]
+    ports: ["8000:8000"]
+    depends_on: { db: { condition: service_healthy }, redis: { condition: service_started } }
+
+  worker:
+    # one worker with the beat scheduler: reads new updates hourly
+    build: { context: ., dockerfile: backend/Dockerfile }
+    command: ["celery", "-A", "app.worker.celery_app", "worker", "--beat", "--loglevel=info", "--concurrency=1"]
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://pulse:pulse@db:5432/pulse
+      REDIS_URL: redis://redis:6379/0
+      GOOGLE_TOKEN_PATH: /srv/secrets/token.json
+      UPDATES_SOURCE: ${UPDATES_SOURCE:-directory}
+    volumes: ["./secrets:/srv/secrets:ro"]
+    depends_on: { db: { condition: service_healthy }, redis: { condition: service_started } }
+
+  web:
+    build: { context: ./web, args: { NEXT_PUBLIC_API_URL: "http://localhost:8000" } }
+    ports: ["3000:3000"]
+    depends_on: [api]
+
+volumes:
+  pgdata:
